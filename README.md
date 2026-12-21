@@ -1,9 +1,11 @@
 <h1>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilbo/vertex-floorplan/HEAD/logo/dark.svg">
-    <img src="https://raw.githubusercontent.com/wilbo/vertex-floorplan/HEAD/logo/light.svg" alt="Vertex" width="366" height="75">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilbo/vrtks/HEAD/logo/dark.svg">
+    <img src="https://raw.githubusercontent.com/wilbo/vrtks/HEAD/logo/light.svg" alt="Vrtks" width="321" height="75">
   </picture>
 </h1>
+
+**Vrtks**, pronounced "vertex" (/ˈvɜːrtɛks/).
 
 Your home's floorplan in Home Assistant's sidebar. Draw it to scale, place your devices on it, and control them from the plan.
 
@@ -13,7 +15,7 @@ Your home's floorplan in Home Assistant's sidebar. Draw it to scale, place your 
 - **Drawn to scale.** Drag walls or type their length in centimeters. Rooms can be L-shaped or slanted, with inner walls, doors, windows and openings.
 - **Everything live.** Lamps glow, speakers play, doors show open or closed. Tap a device to switch it, or open it for brightness, color, volume, position and more.
 - **Desktop, tablet and phone**, in light and dark.
-- **Local.** Vertex runs inside Home Assistant. No account, no cloud.
+- **Local.** Vrtks runs inside Home Assistant. No account, no cloud.
 
 | Edit the plan | Control a device |
 | --- | --- |
@@ -29,20 +31,20 @@ Your home's floorplan in Home Assistant's sidebar. Draw it to scale, place your 
 
 Needs Home Assistant 2026.11 or newer.
 
-1. Open Vertex in the Marketplace and install it:
+1. Open Vrtks in the Marketplace and install it:
 
-   [![Open this repository in your Home Assistant's Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=wilbo&repository=vertex-floorplan&category=integration)
+   [![Open this repository in your Home Assistant's Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=wilbo&repository=vrtks&category=integration)
 
-   Or by hand: **Settings → Marketplace → Add from link**, and paste `https://github.com/wilbo/vertex-floorplan`. Home Assistant asks you to sign in to GitHub the first time.
+   Or by hand: **Settings → Marketplace → Add from link**, and paste `https://github.com/wilbo/vrtks`. Home Assistant asks you to sign in to GitHub the first time.
 
 2. Restart Home Assistant when it asks to.
 3. Add the integration:
 
-   [![Add Vertex to your Home Assistant.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=vertex_floorplan)
+   [![Add Vrtks to your Home Assistant.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=vrtks)
 
-   Or by hand: **Settings → Devices & services → Add integration → Vertex**.
+   Or by hand: **Settings → Devices & services → Add integration → Vrtks**.
 
-Vertex is now in the sidebar.
+Vrtks is now in the sidebar.
 
 <!-- ha-marketplace:exclude-end -->
 
@@ -51,10 +53,10 @@ Vertex is now in the sidebar.
 - **Rooms are your Home Assistant areas.** Give your devices an area and they appear in that room. No areas yet? Add them under **Settings → Areas**.
 - **Who can edit.** The plan is shared by everyone in your home. Administrators edit it; other users see it and control the devices.
 - **Updates** appear under **Settings → Updates** and need a restart of Home Assistant.
-- **Removing Vertex:** delete it under **Settings → Devices & services**, then remove it in the Marketplace.
+- **Removing Vrtks:** delete it under **Settings → Devices & services**, then remove it in the Marketplace.
 
 ## Problems and ideas
 
-[Open an issue](https://github.com/wilbo/vertex-floorplan/issues). Include the version from the top of the panel, and your browser.
+[Open an issue](https://github.com/wilbo/vrtks/issues). Include the version from the top of the panel, and your browser.
 
 What changed in each version: [CHANGELOG.md](CHANGELOG.md).

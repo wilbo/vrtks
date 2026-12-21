@@ -1,4 +1,4 @@
-"""Config flow for Vertex: nothing to ask, adding it puts the panel in the sidebar."""
+"""Config flow for Vrtks: nothing to ask, adding it puts the panel in the sidebar."""
 
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ from homeassistant.config_entries import ConfigFlow, ConfigFlowResult
 from .const import DOMAIN, PANEL_TITLE
 
 
-class VertexConfigFlow(ConfigFlow, domain=DOMAIN):
+class VrtksConfigFlow(ConfigFlow, domain=DOMAIN):
     """One entry per HA (`single_config_entry` in the manifest), with no fields."""
 
     VERSION = 1

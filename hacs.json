@@ -1,6 +1,6 @@
 {
-  "name": "Vertex",
+  "name": "Vrtks",
   "zip_release": true,
-  "filename": "vertex_floorplan.zip",
+  "filename": "vrtks.zip",
   "homeassistant": "2026.11.0"
 }

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.0
+
+Vertex is now called Vrtks. Nothing else changed, and your plan is kept.
+
+The new name is a new integration for Home Assistant, so this version does not arrive as an update. To move over:
+
+1. Delete Vertex under **Settings → Devices & services**, then remove it in the Marketplace.
+2. Install Vrtks as the [README](README.md#install) describes, and add it under **Settings → Devices & services → Add integration → Vrtks**.
+3. Open Vrtks as an administrator once: that brings your plan over.
+
+The panel is now at `/vrtks`; settings kept in the browser (theme, layout) come along.
+
 ## 0.1.1
 
 The same Vertex as 0.1.0, released to check that updates arrive. Nothing to do or change on your side.

@@ -1,4 +1,4 @@
-"""Vertex: draw your floorplan, place devices on it, control them. A sidebar panel."""
+"""Vrtks: draw your floorplan, place devices on it, control them. A sidebar panel."""
 
 from __future__ import annotations
 
@@ -39,7 +39,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     try:
         build = await hass.async_add_executor_job(_read_build)
     except (OSError, ValueError, KeyError) as err:
-        raise ConfigEntryError(f"The panel's files are missing or damaged, reinstall Vertex: {err}") from err
+        raise ConfigEntryError(f"The panel's files are missing or damaged, reinstall Vrtks: {err}") from err
 
     if not hass.data.get(_STATIC_REGISTERED):
         await hass.http.async_register_static_paths(
