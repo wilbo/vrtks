@@ -1,4 +1,9 @@
-# Vertex
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilbo/vertex-floorplan/HEAD/logo/dark.svg">
+    <img src="https://raw.githubusercontent.com/wilbo/vertex-floorplan/HEAD/logo/light.svg" alt="Vertex" width="366" height="75">
+  </picture>
+</h1>
 
 Your home's floorplan in Home Assistant's sidebar. Draw it to scale, place your devices on it, and control them from the plan.
 
