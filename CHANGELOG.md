@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+The same Vertex as 0.1.0, released to check that updates arrive. Nothing to do or change on your side.
+
 ## 0.1.0
 
 First release.
