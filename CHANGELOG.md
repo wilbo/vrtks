@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0
+
+- **Works with the Vrtks phone app** for iPhone and Android, now being tested. The app needs this version or newer.
+- **Everyone in your home can edit the plan**, not only administrators. Vrtks now keeps the plan itself and brings your current one over. In the phone app, only administrators can edit.
+- **Loads faster:** the panel is sent compressed, less than a third of the size.
+
 ## 0.2.0
 
 Vertex is now called Vrtks. Nothing else changed, and your plan is kept.

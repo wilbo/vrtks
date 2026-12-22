@@ -51,7 +51,7 @@ Vrtks is now in the sidebar.
 ## Good to know
 
 - **Rooms are your Home Assistant areas.** Give your devices an area and they appear in that room. No areas yet? Add them under **Settings → Areas**.
-- **Who can edit.** The plan is shared by everyone in your home. Administrators edit it; other users see it and control the devices.
+- **Who can edit.** The plan is shared by everyone in your home, and everyone can edit it.
 - **Updates** appear under **Settings → Updates** and need a restart of Home Assistant.
 - **Removing Vrtks:** delete it under **Settings → Devices & services**, then remove it in the Marketplace.
 

@@ -15,3 +15,11 @@ PANEL_ICON = "vx:vrtks"
 FRONTEND_DIR = Path(__file__).parent / "frontend"
 # Not /vrtks: that path and everything under it is the panel's page.
 STATIC_URL = "/vrtks_files"
+
+# The page the phone app shows (packages/panel/native/).
+APP_DIR = FRONTEND_DIR / "app"
+APP_URL = "/vrtks_app"
+
+# Where the panel kept the plan in HA's frontend system data before the integration stored it,
+# newest first (`vertex:plan`: from when Vrtks was called Vertex). Read once, to bring it over.
+LEGACY_PLAN_KEYS = ("vrtks:plan", "vertex:plan")

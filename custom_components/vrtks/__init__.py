@@ -9,8 +9,12 @@ from homeassistant.components.http import StaticPathConfig
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import ConfigEntryError
+from homeassistant.helpers import config_validation as cv
+from homeassistant.helpers.typing import ConfigType
 
 from .const import (
+    APP_DIR,
+    APP_URL,
     DOMAIN,
     FRONTEND_DIR,
     PANEL_ELEMENT,
@@ -19,6 +23,9 @@ from .const import (
     PANEL_URL_PATH,
     STATIC_URL,
 )
+from .plan import async_register_commands
+
+CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 
 # Set once the static path is registered: HA can't unregister one, so a reload keeps it.
 _STATIC_REGISTERED = f"{DOMAIN}_static_registered"
@@ -27,6 +34,12 @@ _STATIC_REGISTERED = f"{DOMAIN}_static_registered"
 def _read_build() -> str:
     """Read the bundle's file name from version.json (which open pages also poll for the reload toast)."""
     return json.loads((FRONTEND_DIR / "version.json").read_text(encoding="utf-8"))["file"]
+
+
+async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:  # noqa: ARG001
+    """Add the plan's WebSocket commands, once per HA run (HA can't take a command away again)."""
+    async_register_commands(hass)
+    return True
 
 
 def _icons_url(entry: ConfigEntry) -> str:
@@ -43,7 +56,11 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     if not hass.data.get(_STATIC_REGISTERED):
         await hass.http.async_register_static_paths(
-            [StaticPathConfig(STATIC_URL, str(FRONTEND_DIR), cache_headers=True)]
+            [
+                StaticPathConfig(STATIC_URL, str(FRONTEND_DIR), cache_headers=True),
+                # The page keeps its name between builds, so no long cache.
+                StaticPathConfig(APP_URL, str(APP_DIR), cache_headers=False),
+            ]
         )
         hass.data[_STATIC_REGISTERED] = True
 
