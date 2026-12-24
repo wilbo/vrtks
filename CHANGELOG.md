@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0
+
+- **Cameras.** A camera shows on the plan, its tile has a recent picture, and its page plays live.
+- **Move your camera.** Arrows, zoom and home view under the live picture: tap for a small step, hold to keep moving. For Reolink cameras that can pan, tilt or zoom.
+- **Settings on a device's page.** What Home Assistant hides or marks as a setting is now there, folded away. Star the ones you use to keep them up front.
+- **Add to this page.** Put a helper, script or any other entity on a device's page. Stars and additions are shared by everyone in your home.
+
+After updating, reload Vrtks wherever it is still open: the older version drops stars and additions when it saves the plan.
+
 ## 0.3.0
 
 - **Works with the Vrtks phone app** for iPhone and Android, now being tested. The app needs this version or newer.
