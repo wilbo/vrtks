@@ -15,6 +15,7 @@ Your home's floorplan in Home Assistant's sidebar. Draw it to scale, place your 
 - **Drawn to scale.** Drag walls or type their length in centimeters. Rooms can be L-shaped or slanted, with inner walls, doors, windows and openings.
 - **Everything live.** Lamps glow, speakers play, doors show open or closed. Tap a device to switch it, or open it for brightness, color, volume, position and more.
 - **Cameras.** Watch live on a camera's page, and turn it from there if it is a Reolink that moves.
+- **Yours to arrange.** Drag rooms and devices into your own order, and hide what you don't need.
 - **Desktop, tablet and phone**, in light and dark.
 - **Local.** Vrtks runs inside Home Assistant. No account, no cloud.
 

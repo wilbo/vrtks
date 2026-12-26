@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.5.0
+
+- **Put your devices in your own order.** Press Edit at the bottom of the sidebar and drag: devices in a room, your Home favorites, and what is on a device's page.
+- **Hide what you don't need.** In the same mode, the eye button moves a device to "Hidden in Vrtks", at the end of its room or page. Nothing changes in Home Assistant, and it stays on the plan.
+- **Rooms too.** The list of rooms has its own Edit: drag rooms within their floor, or hide them. A floor goes when all its rooms are hidden. On phones the list follows your order, but you change it on a bigger screen.
+- **Tidier device pages.** Starring settings and adding entities to a page are now under Edit as well.
+- **Reset** puts what you see back in the standard order, with nothing hidden or starred.
+
+Order and hiding are shared by everyone in your home.
+
+After updating, reload Vrtks wherever it is still open: the older version drops your order and what you hid when it saves the plan.
+
 ## 0.4.0
 
 - **Cameras.** A camera shows on the plan, its tile has a recent picture, and its page plays live.
