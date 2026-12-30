@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.1
+
+- **Arrange your rooms on your phone too.** Tap the pencil next to the rooms at the top: the full list opens. Hold a room to drag it, or tap the eye to hide it. Works in the browser and in the phone app, where only administrators can edit.
+- **Easier editing by touch.** While you edit, a hint says how to drag, and the hide buttons are easier to hit.
+- **Back goes one step at a time.** It first ends editing, then closes the device's page. Before, Back while editing could leave Vrtks.
+- Fixed: a device's last use no longer shows a time in the future.
+
 ## 0.5.0
 
 - **Put your devices in your own order.** Press Edit at the bottom of the sidebar and drag: devices in a room, your Home favorites, and what is on a device's page.
